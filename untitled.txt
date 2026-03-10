@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindInsight - Psychology Blog</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:#2c3e50;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#34495e;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.container{
+display:flex;
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+.blog{
+flex:3;
+}
+
+.sidebar{
+flex:1;
+margin-left:20px;
+}
+
+.post{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:6px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.ad{
+background:#eaeaea;
+text-align:center;
+padding:30px;
+margin:20px 0;
+border-radius:5px;
+}
+
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>MindInsight</h1>
+<p>Understanding Human Psychology</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Psychology</a>
+<a href="#">Relationships</a>
+<a href="#">Self Growth</a>
+</nav>
+
+<div class="container">
+
+<div class="blog">
+
+<div class="post">
+<h2>Why Do People Overthink?</h2>
+<p>Overthinking happens when the brain tries to solve problems repeatedly without reaching a conclusion. It is often linked with anxiety and fear of uncertainty...</p>
+</div>
+
+<div class="ad">
+Ad Space (Insert Google AdSense Code Here)
+</div>
+
+<div class="post">
+<h2>10 Psychological Facts About Attraction</h2>
+<p>Human attraction is influenced by subconscious cues such as body language, eye contact, and similarity in personality...</p>
+</div>
+
+<div class="post">
+<h2>Signs Someone Is Emotionally Manipulative</h2>
+<p>Emotional manipulation often involves guilt-tripping, gaslighting, and subtle psychological control tactics...</p>
+</div>
+
+</div>
+
+<div class="sidebar">
+
+<div class="ad">
+Sidebar Ad
+</div>
+
+<h3>Popular Topics</h3>
+<ul>
+<li>Dark Psychology</li>
+<li>Body Language</li>
+<li>Emotional Intelligence</li>
+<li>Relationships</li>
+</ul>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 MindInsight | Psychology Blog</p>
+</footer>
+
+</body>
+</html>
